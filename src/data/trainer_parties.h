@@ -324,7 +324,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_GruntMtPyre3[] = {
     {
         .iv = 0,
         .lvl = 35,
-        .species = SPECIES_WISHIWASHI,
+        .species = SPECIES_LUMINEON,
     }};
 
 static const struct TrainerMonNoItemDefaultMoves sParty_GruntWeatherInst4[] = {
@@ -967,6 +967,11 @@ static const struct TrainerMonItemCustomMoves sParty_Randall[] = {
      .species = SPECIES_FURRET,
      .heldItem = ITEM_QUICK_CLAW,
      .moves = {MOVE_QUICK_ATTACK, MOVE_ME_FIRST, MOVE_LAST_RESORT, MOVE_NONE}},
+    {.iv = 100,
+     .lvl = 25,
+     .species = SPECIES_WATCHOG,
+     .heldItem = ITEM_SALAC_BERRY,
+     .moves = {MOVE_QUICK_ATTACK, MOVE_DIG, MOVE_MUD_SHOT, MOVE_SUPER_FANG}},
 };
 
 static const struct TrainerMonItemCustomMoves sParty_Parker[] = {
@@ -2080,7 +2085,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_Steve1[] = {
     {
         .iv = 0,
         .lvl = 22,
-        .species = SPECIES_CHARIZARD,
+        .species = SPECIES_MAGMAR,
     },
 };
 
@@ -10452,8 +10457,8 @@ static const struct TrainerMonNoItemDefaultMoves sParty_GruntMagmaHideout12[] = 
 static const struct TrainerMonNoItemDefaultMoves sParty_GruntMagmaHideout13[] = {
     {
         .iv = 0,
-        .lvl = 32,
-        .species = SPECIES_CHERRIM,
+        .lvl = 34,
+        .species = SPECIES_BELLOSSOM,
     },
     {
         .iv = 0,
