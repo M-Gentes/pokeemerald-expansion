@@ -8184,6 +8184,10 @@ static u16 CalcMoveBasePower(u16 move, u8 battlerAtk, u8 battlerDef)
         if (gBattleMons[battlerDef].status1 & STATUS1_PARALYSIS)
             basePower *= 2;
         break;
+    case EFFECT_SPARKLING_ARIA:
+        if (gBattleMons[battlerDef].status1)
+            basePower *= 1.5;
+        break;
     case EFFECT_WRING_OUT:
         basePower = 120 * gBattleMons[battlerDef].hp / gBattleMons[battlerDef].maxHP;
         break;
@@ -8492,7 +8496,7 @@ static u32 CalcMoveBasePowerAfterModifiers(u16 move, u8 battlerAtk, u8 battlerDe
             MulModifier(&modifier, UQ_4_12(1.2));
         break;
     case ABILITY_PICKPOCKET:
-        if (move == MOVE_THIEF || move == MOVE_COVET)
+        if (move == MOVE_THIEF || move == MOVE_COVET || move == MOVE_SPECTRAL_THIEF)
             MulModifier(&modifier, UQ_4_12(1.5));
         break;
     case ABILITY_PROTOSYNTHESIS:

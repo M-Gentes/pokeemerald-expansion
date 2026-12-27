@@ -950,6 +950,7 @@ static const u16 sRaichuTeachableLearnset[] = {
     MOVE_THUNDER_WAVE,
     MOVE_PLAY_ROUGH,
     MOVE_FOCUS_BLAST,
+    MOVE_SURF,
     MOVE_UNAVAILABLE,
 };
 
@@ -9561,6 +9562,7 @@ static const u16 sMantineTeachableLearnset[] = {
     MOVE_REST,
     MOVE_RETURN,
     MOVE_ROCK_TOMB,
+    MOVE_ROOST,
     MOVE_SECRET_POWER,
     MOVE_SURF,
     MOVE_TOXIC,
@@ -19191,6 +19193,7 @@ static const u16 sMantykeTeachableLearnset[] = {
     MOVE_PROTECT,
     MOVE_RAIN_DANCE,
     MOVE_REST,
+    MOVE_ROOST,
     MOVE_RETURN,
     MOVE_SECRET_POWER,
     MOVE_SURF,
@@ -32964,6 +32967,7 @@ static const u16 sRaichuAlolanTeachableLearnset[] = {
     MOVE_REST,
     MOVE_ROCK_SMASH,
     MOVE_STRENGTH,
+    MOVE_SURF,
     MOVE_THUNDERBOLT,
     MOVE_THUNDER,
     MOVE_TOXIC,
@@ -33055,6 +33059,9 @@ static const u16 sDiglettAlolanTeachableLearnset[] = {
 static const u16 sDugtrioAlolanTeachableLearnset[] = {
     MOVE_CUT,
     MOVE_DIG,
+    MOVE_SURF,
+    MOVE_FLASH_CANNON,
+    MOVE_FLASH,
     MOVE_EARTHQUAKE,
     MOVE_FACADE,
     MOVE_HYPER_BEAM,
