@@ -216,7 +216,7 @@ const struct WildPokemon gRoute110_LandMons[] =
 {
     { 12, 12, SPECIES_TOGEDEMARU },
     { 12, 12, SPECIES_ELECTRIKE },
-    { 12, 12, SPECIES_MERAKI },
+    { 12, 12, SPECIES_PAWMI },
     { 13, 13, SPECIES_PIKACHU },
     { 13, 13, SPECIES_MINUN },
     { 13, 13, SPECIES_PACHIRISU },
